@@ -1,0 +1,4 @@
+变量名 所属过程 分类 类型 层次 地址
+k main 0 integer 0 0
+n f 1 integer 1 1
+n f 0 integer 1 2
